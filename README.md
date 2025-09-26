@@ -1,1 +1,1 @@
-A fun Ping-Pong game using OpenCV
+A Ping-Pong game using OpenCV, created for fun.
